@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PCTO — Attività</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">PCTO 2026</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="berlin.html">Berlino</a></li>
+  </ul>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="particles" id="particles"></div>
+  <h1>Attività</h1>
+  <div class="sub">Le attività del PCTO a Berlino</div>
+  <div class="scroll-indicator">
+    <svg viewBox="0 0 24 40" fill="none" stroke="#f0e6d3" stroke-width="1.5">
+      <rect x="2" y="2" width="20" height="36" rx="10" />
+      <circle cx="12" cy="13" r="3" fill="#e8a87c" stroke="none" />
+    </svg>
+  </div>
+</section>
+
+<section style="min-height: 50vh; display: flex; align-items: center; justify-content: center; padding: 4rem 2rem;">
+  <p style="font-size: 1.2rem; color: rgba(240,230,211,0.6); text-align: center;">Contenuto in arrivo...</p>
+</section>
+
+<footer>
+  PCTO &mdash; Berlino 2026
+</footer>
+
+<script>
+(function() {
+  const container = document.getElementById('particles');
+  for (let i = 0; i < 80; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    p.style.left = Math.random() * 100 + '%';
+    p.style.width = p.style.height = (1 + Math.random() * 3) + 'px';
+    p.style.animationDuration = (15 + Math.random() * 25) + 's';
+    p.style.animationDelay = -(Math.random() * 30) + 's';
+    p.style.opacity = 0.1 + Math.random() * 0.3;
+    container.appendChild(p);
+  }
+})();
+</script>
+
+</body>
+</html>
